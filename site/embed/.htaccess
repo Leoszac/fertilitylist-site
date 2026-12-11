@@ -1,0 +1,4 @@
+# Embeddable widgets: allow framing on other sites (overrides the root SAMEORIGIN header)
+<IfModule mod_headers.c>
+  Header always unset X-Frame-Options
+</IfModule>
