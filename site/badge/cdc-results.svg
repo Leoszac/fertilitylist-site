@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="60" viewBox="0 0 232 60" role="img" aria-label="CDC 2023 IVF results. View on FertilityList">
+<rect x="0.5" y="0.5" width="231" height="59" rx="10" fill="#ffffff" stroke="#237570"/>
+<rect x="8" y="8" width="44" height="44" rx="8" fill="#237570"/>
+<path d="M30 18c-5 6-8 10-8 14a8 8 0 0 0 16 0c0-4-3-8-8-14z" fill="#ffffff"/>
+<text x="62" y="26" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#193f3e">CDC 2023 IVF results</text>
+<text x="62" y="45" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#237570">View on FertilityList →</text>
+</svg>

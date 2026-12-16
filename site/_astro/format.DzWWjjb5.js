@@ -1,0 +1,1 @@
+var e=e=>e=>e==null?`—`:`${e.toFixed(1)}%`,t=e=>t=>t==null?`—`:Math.round(t).toLocaleString(e===`es`?`es-US`:`en-US`),n=e=>e<35?0:e<=37?1:e<=40?2:3;export{t as n,e as r,n as t};
